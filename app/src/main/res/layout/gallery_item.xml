@@ -1,0 +1,30 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <ImageView
+        android:id="@+id/imageViewPhoto"
+        android:layout_width="match_parent"
+        android:layout_height="322dp"
+        android:scaleType="centerCrop" />
+
+    <TextView
+        android:id="@+id/textVendors"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Vendors: " />
+
+    <TextView
+        android:id="@+id/textHashtags"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Hashtags: " />
+
+    <TextView
+        android:id="@+id/textPhone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Phone: " />
+</LinearLayout>

@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">VowMate</string>
+    <string name="default_web_client_id">123</string>
+
+    <string-array name="guest_tags">
+        <item>VIP</item>
+        <item>Front</item>
+        <item>Middle</item>
+        <item>Back</item>
+    </string-array>
+</resources>

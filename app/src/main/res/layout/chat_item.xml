@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="8dp">
+
+    <!-- Left (Received) -->
+    <LinearLayout
+        android:id="@+id/leftMessageLayout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_alignParentStart="true"
+        android:visibility="gone">
+
+        <ImageView
+            android:id="@+id/leftAvatar"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:src="@drawable/ic_user"
+            android:layout_marginEnd="8dp"
+            android:background="@drawable/circle_avatar_bg"
+            android:padding="4dp" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/chat_bubble_left"
+            android:padding="10dp">
+
+            <TextView
+                android:id="@+id/leftSender"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textStyle="bold"
+                android:text="Sender"
+                android:textColor="#333" />
+
+            <TextView
+                android:id="@+id/leftMessage"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Hello from user"
+                android:textColor="#000"
+                android:layout_marginTop="4dp" />
+
+            <TextView
+                android:id="@+id/leftTime"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="10:30"
+                android:textColor="#888"
+                android:textSize="12sp"
+                android:layout_gravity="end"
+                android:layout_marginTop="4dp" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Right (Sent) -->
+    <LinearLayout
+        android:id="@+id/rightMessageLayout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_alignParentEnd="true"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/chat_bubble_right"
+            android:padding="10dp">
+
+            <TextView
+                android:id="@+id/rightSender"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textStyle="bold"
+                android:text="You"
+                android:textColor="#333" />
+
+            <TextView
+                android:id="@+id/rightMessage"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Hello from me"
+                android:textColor="#000"
+                android:layout_marginTop="4dp" />
+
+            <TextView
+                android:id="@+id/rightTime"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="10:31"
+                android:textColor="#888"
+                android:textSize="12sp"
+                android:layout_gravity="end"
+                android:layout_marginTop="4dp" />
+        </LinearLayout>
+
+        <ImageView
+            android:id="@+id/rightAvatar"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:src="@drawable/ic_user"
+            android:layout_marginStart="8dp"
+            android:background="@drawable/circle_avatar_bg"
+            android:padding="4dp" />
+    </LinearLayout>
+
+</RelativeLayout>

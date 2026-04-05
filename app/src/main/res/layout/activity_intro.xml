@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp"
+    android:background="#FFFFFF">
+
+    <!-- Top Floral Accent -->
+    <ImageView
+        android:id="@+id/floralTopLeft"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:src="@drawable/ff"
+        android:alpha="0.7"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <!-- Heart Accent (Right) -->
+    <ImageView
+        android:id="@+id/heartAccentRight"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:src="@drawable/love"
+        android:alpha="0.6"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="32dp" />
+
+    <!-- Logo inside decorative ring -->
+    <FrameLayout
+        android:id="@+id/logoRing"
+        android:layout_width="180dp"
+        android:layout_height="180dp"
+        android:background="@drawable/circle_gold_ring"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="48dp">
+
+        <ImageView
+            android:id="@+id/logoImage"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="20dp"
+            android:src="@drawable/logo"
+            android:scaleType="centerInside"
+            android:contentDescription="App Logo" />
+    </FrameLayout>
+
+    <!-- Elegant Glass Invitation Panel -->
+    <LinearLayout
+        android:id="@+id/weddingPanel"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="@drawable/glass_fancy_card"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:elevation="12dp"
+        android:layout_marginTop="32dp"
+        app:layout_constraintTop_toBottomOf="@id/logoRing"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <TextView
+            android:id="@+id/title1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="You're Invited"
+            android:textColor="#C2A36B"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:fontFamily="serif" />
+
+        <TextView
+            android:id="@+id/title2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Plan Every Detail"
+            android:textColor="#4A684F"
+            android:textSize="22sp"
+            android:fontFamily="serif"
+            android:layout_marginTop="8dp" />
+    </LinearLayout>
+
+    <!-- Call-to-action Button -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnNext"
+        android:layout_width="0dp"
+        android:layout_height="56dp"
+        android:text="Begin Journey"
+        android:textAllCaps="false"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#4A684F"
+        app:cornerRadius="32dp"
+        android:elevation="10dp"
+        android:fontFamily="cursive"
+        android:layout_marginTop="32dp"
+        android:layout_marginBottom="32dp"
+        android:contentDescription="Proceed to next step"
+        app:layout_constraintTop_toBottomOf="@id/weddingPanel"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Bottom Floral Accents -->
+    <!-- Bottom Floral Accents -->
+
+    <ImageView
+        android:layout_width="413dp"
+        android:layout_height="213dp"
+
+        android:src="@drawable/boo"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btnNext" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

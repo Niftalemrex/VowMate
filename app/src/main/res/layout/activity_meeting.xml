@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Header Panel -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#6200EE"
+        android:padding="16dp"
+        android:backgroundTint="#2E5C4F"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/textViewHeader"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Meeting Planner"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <EditText
+        android:id="@+id/editTextMeetingTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Meeting Title"/>
+
+    <EditText
+        android:id="@+id/editTextNotes"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Notes"/>
+
+    <Button
+        android:id="@+id/buttonSelectDateTime"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#2E5C4F"
+        android:text="Select Date &amp; Time"/>
+
+    <TextView
+        android:id="@+id/textViewSelectedDateTime"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="No date/time selected"
+        android:padding="8dp"/>
+
+    <Button
+        android:id="@+id/buttonCreateMeeting"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Create Meeting"
+        android:backgroundTint="#2E5C4F"
+        android:enabled="false"/>
+
+    <TextView
+        android:id="@+id/textViewMeetingLink"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Meeting link will appear here"
+        android:padding="8dp"/>
+
+    <EditText
+        android:id="@+id/editTextManualNumbers"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Manual numbers (comma separated)"/>
+
+    <!-- Removed RecyclerView as contacts syncing is disabled -->
+
+    <Button
+        android:id="@+id/buttonSendInvites"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Send Invites"
+        android:backgroundTint="#2E5C4F"
+        android:enabled="false"/>
+
+    <Button
+        android:id="@+id/buttonJoinMeeting"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Join Meeting"
+        android:backgroundTint="#2E5C4F"
+        android:enabled="false"/>
+
+</LinearLayout>

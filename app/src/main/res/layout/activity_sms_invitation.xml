@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Header Panel -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingBottom="16dp"
+            android:layout_marginBottom="12dp"
+            android:background="#EDEDED"
+            android:padding="12dp"
+            android:elevation="4dp"
+            android:clipToPadding="false">
+
+            <!-- Header Icon (Emoji) -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="💍"
+                android:textSize="28sp"
+                android:layout_marginEnd="12dp" />
+
+            <!-- Header Title -->
+            <TextView
+                android:id="@+id/headerTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="VowMate SMS"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="#2E5C4F" />
+        </LinearLayout>
+
+        <!-- Input: Phone Numbers -->
+        <EditText
+            android:id="@+id/editTextNumbers"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter phone numbers (comma separated)"
+            android:inputType="phone"
+            android:minLines="2"
+            android:maxLines="4"
+            android:scrollbars="vertical"
+            android:padding="12dp" />
+
+        <!-- Input: Message -->
+        <EditText
+            android:id="@+id/editTextMessage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter your message"
+            android:inputType="textMultiLine"
+            android:minLines="4"
+            android:maxLines="6"
+            android:scrollbars="vertical"
+            android:padding="12dp"
+            android:layout_marginTop="16dp" />
+
+        <!-- Send Button -->
+        <Button
+            android:id="@+id/buttonSendSms"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Send SMS"
+            android:backgroundTint="#2E5C4F"
+            android:layout_marginTop="24dp" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,46 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:id="@+id/imagePreview"
+        android:layout_width="match_parent"
+        android:layout_height="306dp"
+        android:background="#DDD"
+        android:scaleType="centerCrop" />
+
+    <Button
+        android:id="@+id/buttonPickImage"
+        android:layout_width="match_parent"
+        android:backgroundTint="#2E5C4F"
+        android:layout_height="wrap_content"
+        android:text="Pick Image" />
+
+    <EditText
+        android:id="@+id/editVendors"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Vendors (comma separated)" />
+
+    <EditText
+        android:id="@+id/editHashtags"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Hashtags (comma separated)" />
+    <EditText
+        android:id="@+id/editPhone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Phone Number"
+        android:inputType="phone" />
+
+    <Button
+        android:id="@+id/buttonUpload"
+        android:backgroundTint="#2E5C4F"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Upload" />
+
+</LinearLayout>

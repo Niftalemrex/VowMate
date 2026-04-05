@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Required for Firebase, Internet access -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.READ_CONTACTS" />
+    <uses-permission android:name="android.permission.SEND_SMS" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+
+
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@drawable/ringg"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/ringg"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.VowMate"
+        tools:targetApi="31">
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <!-- Add HomeActivity declaration -->
+        <activity
+            android:name=".IntroActivity"
+
+            android:exported="true">
+        </activity>
+        <activity android:name=".AuthActivity"
+            android:exported="true">
+            <!-- Optional: Define any specific configurations for the AuthActivity here -->
+        </activity>
+        <activity android:name=".SignUpActivity"
+            android:exported="true">
+            <!-- Optional: Define any specific configurations for the AuthActivity here -->
+        </activity>
+
+        <activity android:name=".FormActivity"
+            android:exported="true">
+
+        </activity>
+        <activity android:name=".HomeActivity"
+            android:exported="true">
+        </activity>
+        <activity android:name=".HuggingFaceClient"
+            android:exported="true">
+        </activity>
+        <activity android:name=".ChatActivity"
+            android:exported="true">
+        </activity>
+        <activity android:name=".ChatSignupActivity"
+            android:exported="true">
+        </activity>
+        <activity android:name=".AddChatUserActivity"
+            android:exported="true">
+        </activity>
+        <activity android:name=".ChatRoomActivity"
+            android:exported="true">
+        </activity>
+
+        <activity android:name=".UsersListActivity"
+            android:exported="true">
+        </activity>
+
+        <activity android:name=".GuestsActivity"
+            android:exported="true">
+        </activity>
+
+        <activity android:name=".GuestManagerActivity"
+            android:exported="true">
+        </activity>
+        <activity android:name=".InvitationsActivity"
+            android:exported="true">
+        </activity>
+        <activity android:name=".AutoActivity"
+            android:exported="true">
+        </activity>
+        <activity android:name=".EmailInvitationActivity"
+            android:exported="true">
+        </activity>
+        <activity android:name=".SmsInvitationActivity"
+            android:exported="true">
+        </activity>
+        <activity android:name=".MeetingActivity"
+            android:exported="true">
+        </activity>
+        <activity android:name=".DailyMeetingActivity"
+            android:supportsPictureInPicture="true"
+            android:configChanges="screenSize|smallestScreenSize|screenLayout|orientation">
+        </activity>
+        <activity android:name=".TasksActivity"
+            android:exported="true">
+        </activity>
+        <activity android:name=".AddTaskActivity"
+            android:exported="true">
+        </activity>
+        <activity android:name=".VendorsActivity"
+            android:exported="true">
+        </activity>
+        <activity android:name=".GalleryActivity"
+            android:exported="true">
+        </activity>
+        <activity android:name=".UploadActivity"
+            android:exported="true">
+        </activity>
+        <activity android:name=".FullScreenImageActivity"
+            android:exported="true">
+        </activity>
+
+
+
+    </application>
+
+</manifest>

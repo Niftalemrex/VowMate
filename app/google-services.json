@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "561483935590",
+    "project_id": "vowmate-580e4",
+    "storage_bucket": "vowmate-580e4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:561483935590:android:42726fe41499677ad422a7",
+        "android_client_info": {
+          "package_name": "com.example.vowmate"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAMgLpLrS_WEwgs_Fm0MMk65Z-8QY8XvHE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

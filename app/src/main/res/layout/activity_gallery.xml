@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="12dp">
+
+    <!-- Toolbar/Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:padding="8dp"
+        android:backgroundTint="#2E5C4F"
+        android:background="?attr/colorPrimary">
+
+        <ImageButton
+            android:id="@+id/buttonBack"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:src="@android:drawable/ic_media_previous"
+            android:tint="@android:color/white" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Wedding Gallery"
+            android:textColor="@android:color/white"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:layout_marginStart="12dp" />
+    </LinearLayout>
+
+    <!-- Search -->
+    <EditText
+        android:id="@+id/editSearchHashtag"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Search by hashtag..."
+        android:padding="10dp"
+        android:background="@android:drawable/editbox_background_normal"
+        android:inputType="text" />
+
+    <Button
+        android:id="@+id/buttonSearch"
+        android:backgroundTint="#2E5C4F"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Search" />
+
+    <!-- Gallery Scroll View -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:id="@+id/galleryContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+    </ScrollView>
+
+    <!-- Upload Button -->
+    <Button
+        android:id="@+id/buttonUpload"
+        android:backgroundTint="#2E5C4F"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Upload New Photo" />
+</LinearLayout>
